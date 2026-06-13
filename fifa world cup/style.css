@@ -1,0 +1,45 @@
+body{
+    background: #371e02;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(104, 79, 16);
+}
+h1{
+    color: goldenrod;
+    font-size: 60px;
+    display: block;
+    text-align: center;
+}
+h2{
+    color:goldenrod;
+}
+.p{
+    border-left: goldenrod 10px solid;
+    color: #ffbc70;
+}
+.arg{
+    display: flex;
+    justify-content: space-between;
+}
+img{
+  border-radius: 45px;
+
+}
+.fxp{
+    background: #f7c081  ;
+    opacity:75%;
+    border-radius: 45px;
+}
+.did{
+    background: #00d100  ;
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-around;
+
+}
+#ball{
+    color:whitesmoke;
+}
+.atro{
+    width: 100%;
+}
